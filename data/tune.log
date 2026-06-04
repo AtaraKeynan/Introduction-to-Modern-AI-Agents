@@ -1,0 +1,43 @@
+npm warn Unknown env config "devdir". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> introduction-to-modern-ai-agents@1.0.0 tune
+> tsx scripts/tune-hyperparams.ts
+
+Golden questions: 8 → /Users/atarak/cursor_projects/Introduction-to-Modern-AI-Agents/eval/golden_questions_500.json
+
+
+=== Ingest tune-cs512-ov10 ===
+Ingest: 500 articles | chunk_size=512 overlap=0.1 namespace=tune-cs512-ov10
+Total chunks: 1724
+AuthenticationError: 401 Authentication Error, All connection attempts failed
+    at APIError.generate (/Users/atarak/cursor_projects/Introduction-to-Modern-AI-Agents/node_modules/openai/src/error.ts:76:14)
+    at OpenAI.makeStatusError (/Users/atarak/cursor_projects/Introduction-to-Modern-AI-Agents/node_modules/openai/src/core.ts:462:21)
+    at OpenAI.makeRequest (/Users/atarak/cursor_projects/Introduction-to-Modern-AI-Agents/node_modules/openai/src/core.ts:526:24)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async embedTexts (/Users/atarak/cursor_projects/Introduction-to-Modern-AI-Agents/lib/openai-client.ts:16:15)
+    at async ingestArticles (/Users/atarak/cursor_projects/Introduction-to-Modern-AI-Agents/lib/ingest-core.ts:78:21)
+    at async main (/Users/atarak/cursor_projects/Introduction-to-Modern-AI-Agents/scripts/tune-hyperparams.ts:51:9) {
+  status: 401,
+  headers: {
+    connection: 'keep-alive',
+    'content-encoding': 'gzip',
+    'content-type': 'application/json',
+    date: 'Thu, 04 Jun 2026 10:53:55 GMT',
+    server: 'railway-hikari',
+    'transfer-encoding': 'chunked',
+    vary: 'accept-encoding',
+    'x-hikari-trace': 'ber1.bpxb',
+    'x-railway-edge': 'railway/europe-west4-drams3a',
+    'x-railway-request-id': 'lhIEsK-YSn2-KQuY55So4g'
+  },
+  request_id: undefined,
+  error: {
+    message: 'Authentication Error, All connection attempts failed',
+    type: 'auth_error',
+    param: 'None',
+    code: '401'
+  },
+  code: '401',
+  param: 'None',
+  type: 'auth_error'
+}

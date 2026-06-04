@@ -1,0 +1,104 @@
+[
+  {
+    "id": "t2-list",
+    "type": 2,
+    "question": "List exactly 3 articles about writing. Return only the titles.",
+    "expected_article_ids": [
+      "5",
+      "10",
+      "12"
+    ],
+    "expected_titles": [
+      "How to Turn Your Popular Blog Series Into a Bestselling Book",
+      "Four Exercises to Strengthen Your Writing",
+      "For Creatives, Silence Isn’t Always Golden"
+    ],
+    "tag": "Writing"
+  },
+  {
+    "id": "t1-sunlight",
+    "type": 1,
+    "question": "Find an article that discusses how exposure to sunlight affects serotonin and mental wellbeing. Provide the title and author.",
+    "expected_article_ids": [
+      "7"
+    ],
+    "expected_titles": [
+      "Sunlight — The Natural Supplement For Our Mental Health"
+    ],
+    "expected_authors": [
+      "['Jerren Gan']"
+    ]
+  },
+  {
+    "id": "t3-sunlight",
+    "type": 3,
+    "question": "Find an article that argues sunlight exposure is linked to serotonin production and can support mental health, and summarise its central argument in 2-3 sentences.",
+    "expected_article_ids": [
+      "7"
+    ],
+    "expected_titles": [
+      "Sunlight — The Natural Supplement For Our Mental Health"
+    ]
+  },
+  {
+    "id": "t1-lazy",
+    "type": 1,
+    "question": "Find an article that explains the difference between laziness and depression. Provide the title and author.",
+    "expected_article_ids": [
+      "88"
+    ],
+    "expected_titles": [
+      "‘Am I Just Lazy?’"
+    ],
+    "expected_authors": [
+      "['Christina Hope']"
+    ]
+  },
+  {
+    "id": "t4-lazy",
+    "type": 4,
+    "question": "I feel low on energy and wonder if I am lazy or actually depressed. Which article would you recommend, and why?",
+    "expected_article_ids": [
+      "88"
+    ],
+    "expected_titles": [
+      "‘Am I Just Lazy?’"
+    ]
+  },
+  {
+    "id": "t3-media",
+    "type": 3,
+    "question": "Find an article about responsible media reporting on suicide to prevent copycat suicides, and summarise its main point in 2-3 sentences.",
+    "expected_article_ids": [
+      "35"
+    ],
+    "expected_titles": [
+      "Avoid Clickbait: Headline Techniques Used by Six Reputable Media Sites"
+    ]
+  },
+  {
+    "id": "t1-covid",
+    "type": 1,
+    "question": "Find an article about how young adults are affected mentally by COVID-19. Provide the title and author.",
+    "expected_article_ids": [
+      "4"
+    ],
+    "expected_titles": [
+      "Mentally, Young Adults Are Suffering Most From COVID"
+    ],
+    "expected_authors": [
+      "['Ryan Fan']"
+    ]
+  },
+  {
+    "id": "t4-mental",
+    "type": 4,
+    "question": "I want practical, beginner-friendly advice on improving my mental health during stressful times. Which article would you recommend, and why?",
+    "expected_article_ids": [
+      "0"
+    ],
+    "expected_titles": [
+      "Mental Note Vol. 24"
+    ]
+  }
+]

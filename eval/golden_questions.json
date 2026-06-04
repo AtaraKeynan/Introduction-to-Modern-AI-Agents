@@ -1,0 +1,38 @@
+[
+  {
+    "id": "t1-fact",
+    "type": 1,
+    "question": "Find an article related to ['Mental Health', 'Health', 'Psychology', 'Science', 'Neuroscience']. Provide the title and author.",
+    "expected_article_ids": [
+      "0"
+    ],
+    "expected_titles": [
+      "Mental Note Vol. 24"
+    ],
+    "expected_authors": [
+      "['Ryan Fan']"
+    ]
+  },
+  {
+    "id": "t3-summary",
+    "type": 3,
+    "question": "Find an article titled \"Mental Note Vol. 24\" or on a similar topic and summarise its central argument in 2-3 sentences.",
+    "expected_article_ids": [
+      "0"
+    ],
+    "expected_titles": [
+      "Mental Note Vol. 24"
+    ]
+  },
+  {
+    "id": "t4-recommend",
+    "type": 4,
+    "question": "I want practical beginner-friendly advice on ['Mental Health', 'Health', 'Psychology', 'Science', 'Neuroscience']. Which article would you recommend, and why?",
+    "expected_article_ids": [
+      "0"
+    ],
+    "expected_titles": [
+      "Mental Note Vol. 24"
+    ]
+  }
+]
