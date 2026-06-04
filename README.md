@@ -52,7 +52,7 @@ npm run eval:e2e
 |-----------|-------|
 | chunk_size | 512 tokens |
 | overlap_ratio | 0.15 |
-| top_k | 12 |
+| top_k | 12 (was 8; raised for type-2 multi-article questions) |
 
 Override via env: `CHUNK_SIZE`, `OVERLAP_RATIO`, `TOP_K`.
 
